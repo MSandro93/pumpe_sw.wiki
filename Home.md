@@ -9,10 +9,22 @@ Refere further paragraphs for detailed information.
 
 # **System overview**
 <p>
-    <img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="test" width="600"/>
+    <img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="test" width="1900"/>
 </p>
 <p>
     image_caption
 </p>
 
 The picture above shows the front panel of the device. In normal operation it is the bottom side of the box to protect it from rain.
+
+## Interface components
+### A: 
+Power connector. A fixed cable to connec to 230V AC for supply.
+
+### B:
+A three pole socket for a motorized valve. 
+| pin | signal                                 |
+|-----|----------------------------------------|
+| 1   | neutral conductor                      |
+| 2   | phase if valve has to open. Else N.c.  |
+| 3   | phase if valve has to close. Else N.c. | 
