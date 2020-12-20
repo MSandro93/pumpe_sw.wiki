@@ -8,12 +8,7 @@ For monitoring the pumps activity a flow control sensor can be attached to the s
 Refere further paragraphs for detailed information.
 
 # **System overview**
-<p>
-    <img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="test" width="1900"/>
-</p>
-<p>
-    image_caption
-</p>
+<img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="front panel" width="1900"/>
 
 The picture above shows the front panel of the device. In normal operation it is the bottom side of the box to protect it from rain.
 
