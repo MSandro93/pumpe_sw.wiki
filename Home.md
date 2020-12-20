@@ -1,0 +1,18 @@
+# Purpose
+The project "pump_ard" is a garden watering system based on a ESP32. The Arduino framework as well as platformio libraries were used for the firmware. The system provides a webserver for setting presets like times for watering. Two watering periodes are implemented. The system pulls the weather forecast for the upcoming day at 00:01. For this service openweathermaps is used. Depending on the sum of predicted rain of the day and a user defined treshold in mm/m^2 the system disables or enabled the watering periodes. If the predicted rain exceeds the defined threshold the watering periodes get disabled and not water will be deployed that day.
+Connection to the internet and a potential client a wifi AP must be provided to the system.
+An intact connection to the AP a red indicator LED is provided.
+A green LED show the systems heartbeat.
+An electrical water pump can be plugged into a plug socket whose neutral conductor and phase are switched by internal relais.
+For monitoring the pumps activity a flow control sensor can be attached to the system. It has to provide a TTL pluse signal with one pulse per rotaion of the inner fan.
+Refere further paragraphs for detailed information.
+
+# **System overview**
+<p>
+    <img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.png" alt="test" width="600"/>
+</p>
+<p>
+    image_caption
+</p>
+
+The picture above shows the front panel of the device. In normal operation it is the bottom side of the box to protect it from rain.
