@@ -8,7 +8,7 @@ For monitoring the pumps activity a flow control sensor can be attached to the s
 Refere further paragraphs for detailed information.
 
 # **System overview**
-<img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="front panel"/>
+<img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="front panel" width="800"/>
 
 The picture above shows the front panel of the device. In normal operation it is the bottom side of the box to protect it from rain.
 
@@ -23,3 +23,32 @@ A three pole socket for a motorized valve.
 | 1   | neutral conductor                      |
 | 2   | phase if valve has to open. Else N.c.  |
 | 3   | phase if valve has to close. Else N.c. | 
+
+### C:
+Red wifi status LED. On if connection to wifi accesspoint is established. Otherwise off.
+
+### D:
+Wifi antenna
+
+### E:
+Green heart beat LED. It toggles every secound if ther system runns normally.
+
+### F:
+Amnesia button. If it is held down for 3 secounds, the stored wifi credentials and all user's presets are resettet.
+
+### G:
+4 pole socket for the flow sensor:
+| pin | signal                      |
+|-----|-----------------------------|
+| 1   | GND                         |
+| 2   | n.c.                        |
+| 3   | +5 V suply for flow sensor  |
+| 4   | TTL signal from flow sensor |
+
+### H:
+4 pole socket for USB. It is used for firmware upload and debugging.
+| pin | signal                      |
+|-----|-----------------------------|
+| 1   | GND                         |
+| 2   | D-                          |
+| 3   | D+                          |
