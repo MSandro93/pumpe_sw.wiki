@@ -9,7 +9,7 @@ Refere further paragraphs for detailed information.
 
 # **System overview**
 <p>
-    <img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.png" alt="test" width="600"/>
+    <img src="https://github.com/MSandro93/pumpe_ard/blob/master/doc/pics/Zeichnung.svg" alt="test" width="600"/>
 </p>
 <p>
     image_caption
