@@ -43,7 +43,7 @@ Wifi probe antenna
 | 1   | GND                         |
 | 2   | D-                          |
 | 3   | D+                          |
-| 3   | VBUS                          |
+| 4   | VBUS                          |
 
 ### H:
 4 pole socket for the flow sensor:
