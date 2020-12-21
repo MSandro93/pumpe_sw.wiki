@@ -3,7 +3,7 @@ The project "pump_ard" is a garden watering system based on a ESP32. The Arduino
 Connection to the internet and a potential client a wifi AP must be provided to the system.
 An intact connection to the AP a red indicator LED is provided.
 A green LED show the systems heartbeat.
-An electrical water pump can be plugged into a plug socket whose neutral conductor and phase are switched by internal relais.
+An electrical water pump can be plugged into a plug socket whose neutral conductor and phase are switched by internal relay.
 For monitoring the pumps activity a flow control sensor can be attached to the system. It has to provide a TTL pluse signal with one pulse per rotaion of the inner fan.
 Refere further paragraphs for detailed information.
 
