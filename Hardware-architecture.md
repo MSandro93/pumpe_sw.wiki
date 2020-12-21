@@ -10,7 +10,7 @@ The following picture shows a block diagramm of the hardware in the box:
 MeanWell RS-15-5
 
 ## olimex ESP32-EVB
-ESP32 devboard olimex ESP32-EVB. ESP32 module replaced with ESP32-WROOM-32U to connect probe antenna.
+ESP32 devboard olimex ESP32-EVB. ESP32 module was replaced with ESP32-WROOM-32U to connect probe antenna.
 
 ## ATmega8
 AVR ATmega8 contoller running on 8 Mhy from internal oscillator. At everz rising edge at INT0 it increamnts a timer. Every 0.5 s a timer overflows and stores the counter value. After that it resets teh counter. If a 'a' is received via UART, the stored value is returned.
