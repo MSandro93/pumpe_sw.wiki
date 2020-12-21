@@ -51,5 +51,5 @@ Wifi probe antenna
 |-----|-----------------------------|
 | 1   | GND                         |
 | 2   | n.c.                        |
-| 3   | +5 V suply for flow sensor  |
+| 3   | +5 V supply for flow sensor  |
 | 4   | TTL signal from flow sensor |
