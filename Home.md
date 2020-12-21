@@ -25,7 +25,7 @@ A three pole socket for a motorized valve.
 | 3   | phase if valve has to close. Else N.c. | 
 
 ### C:
-Green heart beat LED. It toggles every secound if ther system runns normally.
+Green heart beat LED. It toggles every secound if the system runs normally.
 
 ### D:
 Amnesia button. If it is held down for 3 secounds, the stored wifi credentials and all user's presets are resettet.
