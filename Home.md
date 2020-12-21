@@ -21,8 +21,8 @@ A three pole socket for a motorized valve.
 | pin | signal                                 |
 |-----|----------------------------------------|
 | 1   | neutral conductor                      |
-| 2   | phase if valve has to open. Else N.c.  |
-| 3   | phase if valve has to close. Else N.c. | 
+| 2   | phase if valve has to open. Else n.c.  |
+| 3   | phase if valve has to close. Else n.c. | 
 
 ### C:
 Green heart beat LED. It toggles every secound if the system runs normally.
