@@ -14,7 +14,7 @@ The picture above shows the front panel of the device. In normal operation it is
 
 ## Interface components
 ### A: 
-Power connector. A fixed cable to connec to 230V AC for supply.
+Power connector. A fixed cable to connect to 230V AC for supply.
 
 ### B:
 A three pole socket for a motorized valve. 
