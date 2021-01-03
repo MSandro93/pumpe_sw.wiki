@@ -47,9 +47,9 @@ Wifi probe antenna
 
 ### H:
 4 pole socket for the flow sensor:
-| pin | signal                      |
-|-----|-----------------------------|
-| 1   | GND                         |
-| 2   | n.c.                        |
-| 3   | +5 V supply for flow sensor  |
-| 4   | TTL signal from flow sensor |
+| pin | signal                      | color wire to sensor
+|-----|-----------------------------|-----------------------------|
+| 1   | GND                         | grown                       |
+| 2   | n.c.                        |                             |
+| 3   | +5 V supply for flow sensor | green                       |
+| 4   | TTL signal from flow sensor | white                       |
