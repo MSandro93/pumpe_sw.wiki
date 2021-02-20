@@ -17,7 +17,8 @@ The picture above shows the front panel of the device. In normal operation it is
 Power connector. A fixed cable to connect to 230V AC for supply.
 
 ### B:
-A three pole socket for a motorized valve. 
+A three pole socket for a motorized valve.
+Connector: GX20
 | pin | signal                                 |
 |-----|----------------------------------------|
 | 1   | neutral conductor                      |
@@ -38,6 +39,7 @@ Wifi probe antenna
 
 ### G:
 4 pole socket for USB. It is used for firmware upload and debugging.
+Connector: GX12
 | pin | signal                      |
 |-----|-----------------------------|
 | 1   | GND                         |
@@ -47,6 +49,7 @@ Wifi probe antenna
 
 ### H:
 4 pole socket for the flow sensor:
+Connector: GX12
 | pin | signal                      | color wire to sensor
 |-----|-----------------------------|-----------------------------|
 | 1   | GND                         | brown                       |
