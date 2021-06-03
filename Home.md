@@ -29,7 +29,8 @@ Connector: GX20
 Green heart beat LED. It toggles every secound if the system runs normally.
 
 ### D:
-Amnesia button. If it is held down for 3 secounds, the stored wifi credentials and all user's presets are resettet.
+~~Amnesia button. If it is held down for 3 secounds, the stored wifi credentials and all user's presets are resetted. ~~
+Reset button. Resets ESP32 as well as Attiny MCU.
 
 ### E:
 Red wifi status LED. On if connection to wifi accesspoint is established. Otherwise off.
